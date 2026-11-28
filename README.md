@@ -22,7 +22,7 @@ Arduino Uno és ESP-01 (AT firmware) alapú automata növényfigyelő és -önt�
   - Ha az ESP nem válaszol (2 próba után sem), hardveresen (`D10` RST lábon) vagy szoftveresen (`AT+RST`) újraindítja és újra felépíti az AP-t és a webszervert.
 - **Beépített webes felület + Windows asztali kliens:**
   - Reszponzív magyar weboldal közvetlenül az Arduino Flash memóriájából (`PROGMEM`).
-  - Külső Python csomagot nem igénylő asztali alkalmazás ([`noveny_monitor.py`](noveny_monitor.py)).
+  - Külső Python csomagot nem igénylő asztali alkalmazás ([`App/noveny_monitor.py`](noveny_monitor.py)).
 
 ---
 
@@ -90,5 +90,3 @@ const int TALAJ_VIZES_ERTEK  = 170; // Mért nyers érték vízben
 | `/data` | `GET` | Aktuális szenzor- és állapotadatok JSON-ben | `{"t":23.5,"h":51.2,"m":42,"p":"Ki","th":35,"ao":"Be"}` |
 | `/auto` | `GET` | Automata öntözés ki/be váltása (EEPROM-ba mentve) | `OK` |
 | `/set?v=40` | `GET` | Öntözési küszöb beállítása `0–100%` között (EEPROM-ba mentve) | `OK` |
-
----ntáció GitHubra
