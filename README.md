@@ -46,7 +46,7 @@ Az [`okos_noveny_ap/okos_noveny_ap.ino`](okos_noveny_ap/okos_noveny_ap.ino) elej
 
 ```cpp
 // --- Saját Wi-Fi (Access Point) ---
-#define AP_NEV        "OkosNoveny"
+#define AP_NEV        "OkosNoveny" // Access Point saját neve 
 #define AP_JELSZO     "12345678"   // min. 8 karakter WPA2-höz (nyitotthoz: "" és AP_TITKOSITAS 0)
 #define AP_CSATORNA   1            // Wi-Fi csatorna (1–13)
 #define AP_TITKOSITAS 3            // 0 = nyitott, 2 = WPA_PSK, 3 = WPA2_PSK, 4 = WPA_WPA2_PSK
@@ -95,6 +95,7 @@ const int TALAJ_VIZES_ERTEK  = 170; // Mért nyers érték vízben
 
 ## 📁 Fájlstruktúra
 
-- [`okos_noveny_ap/okos_noveny_ap.ino`](okos_noveny_ap/okos_noveny_ap.ino) – Arduino Uno + ESP-01 firmware AP módban
+- [`noveny_ap/noveny.ino`](noveny_ap/noveny_ap.ino) – Arduino Uno + ESP-01 firmware saját WiFi-re (AP-ra) csatlakozik
+- [`noveny_ap/noveny_ap.ino`](noveny_ap/noveny_ap.ino) – Arduino Uno + ESP-01 firmware AP módban
 - [`App/noveny_monitor.py`](App/noveny_monitor.py) – Windows Tkinter asztali monitorozó alkalmazás
-- [`README.md`](README.md) – Projekt dokumentáció GitHubra
+- [`README.md`](README.md) – Projekt dokumentáció
