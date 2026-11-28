@@ -22,7 +22,7 @@ Arduino Uno és ESP-01 (AT firmware) alapú automata növényfigyelő és -önt�
   - Ha az ESP nem válaszol (2 próba után sem), hardveresen (`D10` RST lábon) vagy szoftveresen (`AT+RST`) újraindítja és újra felépíti az AP-t és a webszervert.
 - **Beépített webes felület + Windows asztali kliens:**
   - Reszponzív magyar weboldal közvetlenül az Arduino Flash memóriájából (`PROGMEM`).
-  - Külső Python csomagot nem igénylő asztali alkalmazás ([`App/noveny_monitor.py`](noveny_monitor.py)).
+  - Külső Python csomagot nem igénylő asztali alkalmazás ([`[App/noveny_monitor.py](https://github.com/bszedm/greenhouse/blob/main/App/noveny_monitor.py)`](noveny_monitor.py)).
 
 ---
 
