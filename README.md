@@ -22,7 +22,7 @@ Arduino Uno és ESP-01 (AT firmware) alapú automata növényfigyelő és -önt�
   - Ha az ESP nem válaszol (2 próba után sem), hardveresen (`D10` RST lábon) vagy szoftveresen (`AT+RST`) újraindítja és újra felépíti az AP-t és a webszervert.
 - **Beépített webes felület + Windows asztali kliens:**
   - Reszponzív magyar weboldal közvetlenül az Arduino Flash memóriájából (`PROGMEM`).
-  - Külső Python csomagot nem igénylő asztali alkalmazás ([`[App/noveny_monitor.py](https://github.com/bszedm/greenhouse/blob/main/App/noveny_monitor.py)`](noveny_monitor.py)).
+  - Külső Python csomagot nem igénylő asztali alkalmazás ([`App/noveny_monitor.py`](App/noveny_monitor.py)).
 
 ---
 
@@ -61,7 +61,7 @@ const int TALAJ_VIZES_ERTEK  = 170; // Mért nyers érték vízben
 ## 🚀 Telepítés és használat
 
 ### 1. Arduino kód feltöltése
-1. Nyisd meg az okos_noveny_ap/okos_noveny_ap.ino fájlt az **Arduino IDE**-ben.
+1. Nyisd meg az [`okos_noveny_ap/okos_noveny_ap.ino`](okos_noveny_ap/okos_noveny_ap.ino) fájlt az **Arduino IDE**-ben.
 2. Telepítsd a szükséges könyvtárat (ha még nincs meg): **DHT sensor library** (`DHT.h`, Adafruit).
 3. Válaszd ki az **Arduino Uno** panelt és a megfelelő soros portot, majd töltsd fel a kódot.
 4. A Soros Monitoron (`9600` baud) ellenőrizheted az ESP indítását és az `AT+CIFSR` által kiírt AP IP-címet (alapértelmezetten `192.168.4.1`).
@@ -76,9 +76,9 @@ const int TALAJ_VIZES_ERTEK  = 170; // Mért nyers érték vízben
 1. Csatlakozz a számítógéppel az `OkosNoveny` Wi-Fi hálózatra.
 2. Indítsd el a Tkinter alkalmazást (csak beépített Python modulokat használ):
    ```bash
-   python noveny_monitor.py
+   python App/noveny_monitor.py
    ```
-3. Az alsó **Cím:** mezőbe írd be a **`http://192.168.4.1`** címet, majd kattints az **Alkalmaz** gombra (az app elmenti a `noveny_config.json` fájlba).
+3. Az alsó **Cím:** mezőbe írd be a **`http://192.168.4.1`** címet, majd kattints az **Alkalmaz** gombra (az app elmenti az `App/noveny_config.json` fájlba).
 
 ---
 
@@ -90,3 +90,11 @@ const int TALAJ_VIZES_ERTEK  = 170; // Mért nyers érték vízben
 | `/data` | `GET` | Aktuális szenzor- és állapotadatok JSON-ben | `{"t":23.5,"h":51.2,"m":42,"p":"Ki","th":35,"ao":"Be"}` |
 | `/auto` | `GET` | Automata öntözés ki/be váltása (EEPROM-ba mentve) | `OK` |
 | `/set?v=40` | `GET` | Öntözési küszöb beállítása `0–100%` között (EEPROM-ba mentve) | `OK` |
+
+---
+
+## 📁 Fájlstruktúra
+
+- [`okos_noveny_ap/okos_noveny_ap.ino`](okos_noveny_ap/okos_noveny_ap.ino) – Arduino Uno + ESP-01 firmware AP módban
+- [`App/noveny_monitor.py`](App/noveny_monitor.py) – Windows Tkinter asztali monitorozó alkalmazás
+- [`README.md`](README.md) – Projekt dokumentáció GitHubra
