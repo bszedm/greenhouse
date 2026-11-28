@@ -42,7 +42,7 @@ Arduino Uno és ESP-01 (AT firmware) alapú automata növényfigyelő és -önt�
 
 ## ⚙️ Konfiguráció (AP és szenzorok)
 
-Az [`okos_noveny_ap/okos_noveny_ap.ino`](okos_noveny_ap/okos_noveny_ap.ino) elején módosíthatók az AP és kalibrációs beállítások:
+Az [`noveny_ap/noveny_ap.ino`](noveny_ap/noveny_ap.ino) elején módosíthatók az AP és kalibrációs beállítások:
 
 ```cpp
 // --- Saját Wi-Fi (Access Point) ---
