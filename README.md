@@ -61,7 +61,7 @@ const int TALAJ_VIZES_ERTEK  = 170; // Mért nyers érték vízben
 ## 🚀 Telepítés és használat
 
 ### 1. Arduino kód feltöltése
-1. Nyisd meg az [`okos_noveny_ap/okos_noveny_ap.ino`](okos_noveny_ap/okos_noveny_ap.ino) fájlt az **Arduino IDE**-ben.
+1. Nyisd meg az [`noveny_ap/noveny_ap.ino`](noveny_ap/noveny_ap.ino) fájlt az **Arduino IDE**-ben.
 2. Telepítsd a szükséges könyvtárat (ha még nincs meg): **DHT sensor library** (`DHT.h`, Adafruit).
 3. Válaszd ki az **Arduino Uno** panelt és a megfelelő soros portot, majd töltsd fel a kódot.
 4. A Soros Monitoron (`9600` baud) ellenőrizheted az ESP indítását és az `AT+CIFSR` által kiírt AP IP-címet (alapértelmezetten `192.168.4.1`).
