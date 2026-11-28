@@ -42,11 +42,11 @@ Arduino Uno és ESP-01 (AT firmware) alapú automata növényfigyelő és -önt�
 
 ## ⚙️ Konfiguráció (AP és szenzorok)
 
-Az [`noveny_ap/noveny_ap.ino`](noveny_ap/noveny_ap.ino) elején módosíthatók az AP és kalibrációs beállítások:
+A [`noveny_ap.ino`](noveny_ap.ino) elején módosíthatók az AP és kalibrációs beállítások:
 
 ```cpp
 // --- Saját Wi-Fi (Access Point) ---
-#define AP_NEV        "OkosNoveny" // Access Point saját neve 
+#define AP_NEV        "OkosNoveny" // Access Point saját neve
 #define AP_JELSZO     "12345678"   // min. 8 karakter WPA2-höz (nyitotthoz: "" és AP_TITKOSITAS 0)
 #define AP_CSATORNA   1            // Wi-Fi csatorna (1–13)
 #define AP_TITKOSITAS 3            // 0 = nyitott, 2 = WPA_PSK, 3 = WPA2_PSK, 4 = WPA_WPA2_PSK
@@ -61,7 +61,7 @@ const int TALAJ_VIZES_ERTEK  = 170; // Mért nyers érték vízben
 ## 🚀 Telepítés és használat
 
 ### 1. Arduino kód feltöltése
-1. Nyisd meg az [`noveny_ap/noveny_ap.ino`](noveny_ap/noveny_ap.ino) fájlt az **Arduino IDE**-ben.
+1. Nyisd meg a [`noveny_ap.ino`](noveny_ap.ino) fájlt az **Arduino IDE**-ben.
 2. Telepítsd a szükséges könyvtárat (ha még nincs meg): **DHT sensor library** (`DHT.h`, Adafruit).
 3. Válaszd ki az **Arduino Uno** panelt és a megfelelő soros portot, majd töltsd fel a kódot.
 4. A Soros Monitoron (`9600` baud) ellenőrizheted az ESP indítását és az `AT+CIFSR` által kiírt AP IP-címet (alapértelmezetten `192.168.4.1`).
@@ -95,7 +95,7 @@ const int TALAJ_VIZES_ERTEK  = 170; // Mért nyers érték vízben
 
 ## 📁 Fájlstruktúra
 
-- [`noveny_ap/noveny.ino`](noveny_ap/noveny_ap.ino) – Arduino Uno + ESP-01 firmware saját WiFi-re (AP-ra) csatlakozik
-- [`noveny_ap/noveny_ap.ino`](noveny_ap/noveny_ap.ino) – Arduino Uno + ESP-01 firmware AP módban
+- [`noveny.ino`](noveny.ino) – Arduino Uno + ESP-01 firmware meglévő/otthoni Wi-Fi hálózathoz (STA mód)
+- [`noveny_ap.ino`](noveny_ap.ino) – Arduino Uno + ESP-01 firmware önálló Access Point módban (AP)
 - [`App/noveny_monitor.py`](App/noveny_monitor.py) – Windows Tkinter asztali monitorozó alkalmazás
 - [`README.md`](README.md) – Projekt dokumentáció
