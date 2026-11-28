@@ -21,8 +21,8 @@
 #define PUMPA_RELE_PIN 7
 
 // --- Otthoni Wi-Fi ---
-#define WIFI_NEV "ARRIS-1A8C"
-#define WIFI_JELSZO "BD126EE8ECB5AF04"
+#define WIFI_NEV "" //Saját wifi neve
+#define WIFI_JELSZO "" //Saját wifi jelszava
 
 // --- Kalibráció ---
 const int TALAJ_SZARAZ_ERTEK = 490;      // Mért nyers érték szárazon
